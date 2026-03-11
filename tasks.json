@@ -1,0 +1,25 @@
+{
+  "tasks": [
+    {
+      "id": "A",
+      "name": "Download Data",
+      "priority": 1,
+      "depends_on": [],
+      "duration_ms": 2000
+    },
+    {
+      "id": "B",
+      "name": "Clean Data",
+      "priority": 2,
+      "depends_on": ["A"],
+      "duration_ms": 3000
+    },
+    {
+      "id": "C",
+      "name": "Train Model",
+      "priority": 1,
+      "depends_on": ["B"],
+      "duration_ms": 4000
+    }
+  ]
+}
